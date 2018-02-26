@@ -15,7 +15,7 @@
 ## Idea Proposal
 * [Steepr Proposal](https://docs.google.com/document/d/1_Wy7i7UJck8B6JG-80hE65p4d55hFkwLKkPzebEDS_o/edit)
 ## Calendar
-* [Calendar Found Here](* [Steepr Proposal](https://docs.google.com/document/d/1_Wy7i7UJck8B6JG-80hE65p4d55hFkwLKkPzebEDS_o/edit))
+* [Calendar Found Here](https://docs.google.com/document/d/1_Wy7i7UJck8B6JG-80hE65p4d55hFkwLKkPzebEDS_o/edit)
 ## Product Backlog
 ## Architecture & Design
 ## Content

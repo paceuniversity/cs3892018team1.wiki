@@ -5,8 +5,8 @@
 
 | Name                 | Role  | Contact           |
 | -------------------- |:-----:| :----------------:|
-| Yevgeniy Shatrovskiy |       | js17500n@pace.edu |
-| John Mulcahy         |       | jm74793n@pace.edu |               
+| John Mulcahy         |   **Team Leader**   | jm74793n@pace.edu |  
+| Yevgeniy Shatrovskiy |       | js17500n@pace.edu |             
 | Suzy Vogel           |       | sv36453n@pace.edu |
 | Brandon Wong         |       | bw08623n@pace.edu |
 | Marcus Vilaro        |       | mv23147n@pace.edu |

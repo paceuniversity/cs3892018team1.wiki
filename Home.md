@@ -11,7 +11,7 @@
 | Brandon Wong         |       | bw08623n@pace.edu |
 | Marcus Vilaro        |       | mv23147n@pace.edu |
 
-![](https://imgur.com/a/sbhzM)
+![](https://i.imgur.com/kVBjvI1.jpg)
 
 ## Description
 Steepr is an innovative, user friendly mobile application, aimed at streamlining the process of brewing tea, in efforts to create a delicious final project, with little to no stress. To many people entering the marvelous world of tea brewing, the varying temperatures and steep times from type to type can be daunting, and often times in the beginning, the tea might taste bitter, as the correct conditions were not known. With our application, the user enters the strain of tea, and are then presented with the proper water temperature and steep time seamlessly. With future plans for Bluetooth peripheral integration and Smart Speaker capabilities, we at Steepr hope to integrate into your day to day life, and open the doors of tea brewing to all. 

@@ -21,6 +21,7 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 * [Calendar Found Here](https://calendar.google.com/calendar?cid=OXUwZHJsYXZnYTloY2RiaTkxcTNvcG81OWtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 ## Product Backlog
 * [Backlog](https://docs.google.com/spreadsheets/d/1pdn1JGuhFA_1lDgZVbvXO04e7BXaoJKgfjgMNQXFVhE/edit?usp=sharing)
+* [Requirements Discovery](https://docs.google.com/document/d/14JcjWMgdFaEND_6xrc7-pr3qqjGlYYCmDPrHWkqUVzY/edit?usp=sharing)
 ## Architecture & Design
 ## Content
 ## Sprint 1

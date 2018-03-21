@@ -26,6 +26,7 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 ## Architecture & Design
 ## Content
 ## Sprint 1
+* [Planning / Goal](https://docs.google.com/spreadsheets/d/1pdn1JGuhFA_1lDgZVbvXO04e7BXaoJKgfjgMNQXFVhE/edit#gid=996497137)
 ## Sprint 2
 ## Sprint 3
 ## Process description

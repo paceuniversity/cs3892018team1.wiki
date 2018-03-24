@@ -23,7 +23,7 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 * [Backlog](https://docs.google.com/spreadsheets/d/1pdn1JGuhFA_1lDgZVbvXO04e7BXaoJKgfjgMNQXFVhE/edit?usp=sharing)
 * [Requirements Discovery](https://docs.google.com/document/d/14JcjWMgdFaEND_6xrc7-pr3qqjGlYYCmDPrHWkqUVzY/edit?usp=sharing)
 * [Requirements Validation for Team 3](https://docs.google.com/document/d/1-0pckkgpY2tMTIuBg5LCd8nH1bvwCMoe-HtYM7gPcSY/edit?usp=sharing)
-* [Requirements Validation for Team 1] (https://docs.google.com/document/d/1EoIVpBtE1BsBqvXcT3Pe4qDK5_VpsnL8IfYqaq9bgaU/edit)
+* [Requirements Validation for Team 1](https://docs.google.com/document/d/1EoIVpBtE1BsBqvXcT3Pe4qDK5_VpsnL8IfYqaq9bgaU/edit)
 * [Feedback from Dr. Scharff](https://github.com/paceuniversity/cs3892018team1/issues/2)
 ## Architecture & Design
 ## Content

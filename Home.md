@@ -30,6 +30,7 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 ## Sprint 1
 * [Planning / Goal](https://docs.google.com/spreadsheets/d/1pdn1JGuhFA_1lDgZVbvXO04e7BXaoJKgfjgMNQXFVhE/edit#gid=996497137)
 * [Scrum Meeting 1](https://docs.google.com/document/d/1yS8yW7FQFVxki9OeXGNNtPV5HwMqELA5tSRbl_0QtKE/edit?usp=sharing)
+* [Scrum Meeting 2](https://docs.google.com/document/d/1UyojtFDRGYk1Oe9v5fCEyCiwVBA11Dq8SIz-6e-j8hg/edit?usp=sharing)
 ## Sprint 2
 ## Sprint 3
 ## Process description

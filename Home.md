@@ -47,3 +47,7 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 ![Slack Logo](https://www.bvoip.com/hubfs/slacksmall.png?t=1519184055383)
 ## Tools
 ![Android Studio Logo](https://qph.fs.quoracdn.net/main-qimg-410b7c14506b660d066578a4f99b716e-c)
+![Firebase](https://firebase.google.com/images/brand-guidelines/logo-standard.png)
+![Proto.io](http://airinstitute.org/wp-content/uploads/2017/01/protoio_logo_l.png)
+![Adobe Photoshop](https://www.freepnglogos.com/uploads/photoshop-png-logo/adobe-photoshop-course-png-logo-16.png)
+![Adobe Illustrator](https://twopennyblog.files.wordpress.com/2016/05/illustrator-full-logo.png?w=564)

@@ -11,7 +11,7 @@
 | Brandon Wong         |       | bw08623n@pace.edu |
 | Marcus Vilaro        |       | mv23147n@pace.edu |
 
-![](https://i.imgur.com/kVBjvI1.jpg)
+<img src="https://i.imgur.com/kVBjvI1.jpg" width="75%" height="75%">
 
 ## Description
 Steepr is an innovative, user friendly mobile application, aimed at streamlining the process of brewing tea, in efforts to create a delicious final project, with little to no stress. To many people entering the marvelous world of tea brewing, the varying temperatures and steep times from type to type can be daunting, and often times in the beginning, the tea might taste bitter, as the correct conditions were not known. With our application, the user enters the strain of tea, and are then presented with the proper water temperature and steep time seamlessly. With future plans for Bluetooth peripheral integration and Smart Speaker capabilities, we at Steepr hope to integrate into your day to day life, and open the doors of tea brewing to all. 
@@ -52,7 +52,8 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 ![Slack Logo](https://www.bvoip.com/hubfs/slacksmall.png?t=1519184055383)
 ## Tools
 ![Android Studio Logo](https://qph.fs.quoracdn.net/main-qimg-410b7c14506b660d066578a4f99b716e-c)
-![Firebase](https://firebase.google.com/images/brand-guidelines/logo-standard.png)
-![Proto.io](http://airinstitute.org/wp-content/uploads/2017/01/protoio_logo_l.png)
-![Adobe Photoshop](https://www.freepnglogos.com/uploads/photoshop-png-logo/adobe-photoshop-course-png-logo-16.png)
-![Adobe Illustrator](https://twopennyblog.files.wordpress.com/2016/05/illustrator-full-logo.png?w=564)
+<img src="https://firebase.google.com/images/brand-guidelines/logo-standard.png" width="40%" height="40%">
+<img src="http://airinstitute.org/wp-content/uploads/2017/01/protoio_logo_l.png" width="40%" height="40%">
+<img src="https://www.freepnglogos.com/uploads/photoshop-png-logo/adobe-photoshop-course-png-logo-16.png" width="40%" height="40%">
+
+<img src="https://twopennyblog.files.wordpress.com/2016/05/illustrator-full-logo.png?w=564" width="40%" height="40%">

@@ -29,6 +29,7 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 ## Content
 ## Sprint 1
 * [Planning / Goal](https://docs.google.com/spreadsheets/d/1pdn1JGuhFA_1lDgZVbvXO04e7BXaoJKgfjgMNQXFVhE/edit#gid=996497137)
+* [Tea List](https://docs.google.com/spreadsheets/d/1BmwlrqL5ClPqwdW6jnClxNEef3kuismCpcncxk9zmtY/edit#gid=0)
 * US1 - Create User:           Yevgeniy - 14 Hrs
 * US4 - Main Menu:             John - 14 Hrs, Suzy - 16 Hrs
 * US7 - Individual Tea Page:   Brandon - 10 Hrs

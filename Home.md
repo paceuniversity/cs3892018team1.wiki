@@ -40,7 +40,7 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 * [Scrum Meeting 3](https://docs.google.com/document/d/1TlNp0v-lg5DLfOPr4yzIVCCs_cZxL5oRUbaosAJgEG8/edit?usp=sharing)
 * [Demo Doc](https://docs.google.com/document/d/1vJktjqsYIrepFwbFV6_2wvviMkevwovwCpSuqxAjzas/edit?usp=sharing)
 * [Demo Presentation](https://docs.google.com/presentation/d/1JyWKUZtuUgr9KlqI-SUXDhj9oDLtPZEBKrM4mtWmPE4/edit?usp=sharing)
-* [APK](https://drive.google.com/drive/folders/1tla21DadFQAQAOziFFfdpMaZxZlUIR4z)
+* [APK](https://drive.google.com/drive/folders/1rQ0K--pdlEcnLejE-WKWjNts_BxnqxJx?usp=sharing)
 ## Sprint 2
 * [Planning / Goal](https://docs.google.com/spreadsheets/d/1pdn1JGuhFA_1lDgZVbvXO04e7BXaoJKgfjgMNQXFVhE/edit?usp=sharing)
 * [Scrum Meeting 1](https://docs.google.com/document/d/1O_GhYv2YaiyLiSLS8dPvc-_gEL40IrZk9xntoQy_QyE/edit?usp=sharing)
@@ -48,6 +48,7 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 * [Scrum Meeting 3](https://docs.google.com/document/d/1Fn2ZiGlQxc-gx4tSdk5N33SMI1_Wijr8le1bXcwJKEw/edit?usp=sharing)
 * [Demo Doc](https://docs.google.com/document/d/1uRydJ927wVagb9caLvvsSGBku4DnVifTWtevMxva3PU/edit?usp=sharing)
 * [Demo Presentation](https://docs.google.com/presentation/d/1MTBuZnKvfcsz5XNAlTcFSxzEFux2JmKiuEK6iSAomNM/edit?usp=sharing)
+* [APK](https://drive.google.com/drive/folders/1q2f4cSVef1qsucSvh280nk4caTai1f3S?usp=sharing)
 ## Sprint 3
 ## Process description
 ## Project Evaluation

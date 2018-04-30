@@ -26,6 +26,7 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 * [Requirements Validation for Team 1](https://docs.google.com/document/d/1EoIVpBtE1BsBqvXcT3Pe4qDK5_VpsnL8IfYqaq9bgaU/edit)
 * [Feedback from Dr. Scharff](https://github.com/paceuniversity/cs3892018team1/issues/2)
 ## Architecture & Design
+* [Architecture Doc](https://docs.google.com/document/d/1Dg5J4hxlQaanYom-IyLQeb_rsJbHXC81Bkaxtj0DQ2w/edit?usp=sharing)
 ## Content
 ## Sprint 1
 * [Planning / Goal](https://docs.google.com/spreadsheets/d/1pdn1JGuhFA_1lDgZVbvXO04e7BXaoJKgfjgMNQXFVhE/edit#gid=996497137)
@@ -52,6 +53,7 @@ Steepr is an innovative, user friendly mobile application, aimed at streamlining
 * [APK](https://drive.google.com/drive/folders/1q2f4cSVef1qsucSvh280nk4caTai1f3S?usp=sharing)
 ## Sprint 3
 * [Scrum Meeting 1](https://docs.google.com/document/d/1-JJZFkqN3iPtCML3hV9WxzL3bBfgQq8t9JtuRCMYACU/edit?usp=sharing)
+* [Scrum Meeting 2](https://docs.google.com/document/d/1xYJylAbzN0eb_4Sz8x2Vl5_duBuzKPmF9ZM1YQ6qGOQ/edit?usp=sharing)
 * [Planning / Goal](https://docs.google.com/spreadsheets/d/1pdn1JGuhFA_1lDgZVbvXO04e7BXaoJKgfjgMNQXFVhE/edit#gid=1931816663)
 ## Process description
 ## Project Evaluation

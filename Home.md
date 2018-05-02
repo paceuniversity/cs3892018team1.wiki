@@ -14,7 +14,7 @@
 <img src="https://i.imgur.com/kVBjvI1.jpg" width="75%" height="75%">
 
 ## Description
-Steepr is an innovative, user friendly mobile application, aimed at streamlining the process of brewing tea, in efforts to create a delicious final project, with little to no stress. To many people entering the marvelous world of tea brewing, the varying temperatures and steep times from type to type can be daunting, and often times in the beginning, the tea might taste bitter, as the correct conditions were not known. With our application, the user enters the strain of tea, and are then presented with the proper water temperature and steep time seamlessly. With future plans for Bluetooth peripheral integration and Smart Speaker capabilities, we at Steepr hope to integrate into your day to day life, and open the doors of tea brewing to all. 
+Steepr is an innovative, user friendly mobile application, aimed at streamlining the process of brewing tea, in efforts to create a delicious final project, with little to no stress. To many people entering the marvelous world of tea brewing, the varying temperatures and steep times from type to type can be daunting, and often times in the beginning, the tea might taste bitter, as the correct conditions were not known. With our application, the user enters the strain of tea, and are then presented with the proper water temperature and steep time seamlessly. We at Steepr hope to integrate into your day to day life, and open the doors of tea brewing to all. 
 ## Idea Proposal
 * [Steepr Proposal](https://docs.google.com/document/d/1_Wy7i7UJck8B6JG-80hE65p4d55hFkwLKkPzebEDS_o/edit)
 ## Calendar
